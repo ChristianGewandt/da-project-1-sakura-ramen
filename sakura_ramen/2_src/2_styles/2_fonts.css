@@ -1,0 +1,59 @@
+/**
+ * 3.2.1 raleway_fonts
+ * ----------------------------------------------------
+ * 3.2.1.1 raleway_regular 
+ * 3.2.1.2 raleway_bold
+ */
+
+
+/* 3.2.1.1 raleway_regular */
+@font-face {
+    font-display: swap;
+    font-family: 'raleway';
+    font-style: normal;
+    font-weight: normal;
+    src: url('/sakura_ramen/2_src/1_assets/Fonts/1_raleway_font/Raleway-Regular.ttf') format('truetype');
+}
+
+
+
+/* 3.2.1.2 raleway_bold */
+@font-face {
+    font-display: swap;
+    font-family: 'raleway';
+    font-style: normal;
+    font-weight: bold;
+    src: url('/sakura_ramen/2_src/1_assets/Fonts/1_raleway_font/Raleway-Bold.ttf') format('truetype');
+}
+
+
+
+/**
+ * 3.2.1 economica_fonts
+ * ----------------------------------------------------
+ * 3.2.1.1 economica_regular
+ * 3.2.1.2 economica_bold
+ *
+ */
+
+
+/* 3.2.1.1 economica_regular */
+@font-face {
+    font-display: swap;
+    font-family: 'economica';
+    font-style: normal;
+    font-weight: normal;
+    src: url('/sakura_ramen/2_src/1_assets/Fonts/2_economica_font/Economica-Regular.ttf') format('truetype');
+
+}
+
+
+
+/* 3.2.1.2 economica_bold */
+@font-face {
+    font-display: swap;
+    font-family: 'economica';
+    font-style: normal;
+    font-weight: bold;
+    src: url('/sakura_ramen/2_src/1_assets/Fonts/2_economica_font/Economica-Bold.ttf') format('truetype');
+}
